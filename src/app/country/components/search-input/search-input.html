@@ -1,0 +1,16 @@
+<section class="flex flex-ropw gap-2 mt-2">
+  <input
+    type="text"
+    class="input input-bordered mr-2 w-56"
+    [placeholder]="placeholder()"
+    autofocus
+    #txtSearch
+    (keyup.enter)="country.emit( txtSearch.value )"
+  >
+  <button
+    class="btn btn-primary"
+    (click)="country.emit( txtSearch.value )"
+  >
+    Buscar
+  </button>
+</section>
