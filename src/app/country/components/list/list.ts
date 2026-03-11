@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { CountryMapped } from '../../interfaces/country.interface';
 
 @Component({
   selector: 'country-list',
@@ -6,4 +7,6 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   templateUrl: './list.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class List { }
+export class List {
+  countries = input.required<CountryMapped[]>();
+}
